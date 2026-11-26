@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @keikaye
 - 👀 I’m interested in any programming languages
-- 🌱 I’m currently learning C#, JavaScript, & PHP
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+- 🌱 I’m currently learning JavaScript, Python
+- 💞️ I’m looking to collaborate on any projects that can activate or enhance my software skills
+- 📫 rosariodianakaye@gmail.com
 - 😄 Pronouns: she/they
 - ⚡ Fun fact: 
 
